@@ -1,5 +1,5 @@
 // 오프라인 지원: 페이지는 네트워크 우선(최신 버전) + 실패 시 캐시. 캐시되는 것은 암호화된 파일뿐이다.
-const CACHE = 'lm2-20261208111631';
+const CACHE = 'lm2-20261209004927';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) =>
